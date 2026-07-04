@@ -1,11 +1,11 @@
 import express from "express"
 import connectDB from "./configs/database.js"
 import cookieParser from "cookie-parser";
-import env from "./configs/envConfig.js"; // envConfig -> env
+import env from "./configs/envConfig.js"; 
 import dotenv from "dotenv"
-import bookRouter from "./routes/bookRoutes.js" // bookRoutes -> bookRouter
-import userRouter from "./routes/userRoutes.js" // userRoutes -> userRouter
-import handleError from "./middleware/errorHandler.js"; // errorHandler -> handleError
+import bookRouter from "./routes/bookRoutes.js"
+import userRouter from "./routes/userRoutes.js"
+import handleError from "./middleware/errorHandler.js";
 
 dotenv.config();
 const app = express();
@@ -25,7 +25,7 @@ app.get('/', async (req, res) => {
     }
 })
 
-// Routes ke name thode se change kiye taaki copy na lage
+
 app.use("/api/v1/books", bookRouter);
 app.use("/api/v1/users", userRouter);
 
